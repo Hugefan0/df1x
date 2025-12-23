@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "df1x"
+version = "0.1.0"
+description = "Allen-Bradley DF1 (SLC-500/MicroLogix) serial driver for Python"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+authors = [{name = "Matthew McKinney"}]
+dependencies = ["pyserial>=3.5"]
+
+[tool.setuptools]
+packages = ["df1x"]
